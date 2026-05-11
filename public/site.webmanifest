@@ -1,0 +1,17 @@
+{
+  "name": "SkyElite",
+  "short_name": "SkyElite",
+  "description": "Premium Private Jets - Accessible Luxury Aviation",
+  "start_url": "https://skyelite.newaihubber.com/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#202A36",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

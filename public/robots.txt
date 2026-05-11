@@ -1,8 +1,27 @@
 # https://robotstxt.org/robotstxt.html
+
+# SkyElite Private Jets - Robots.txt
+
 User-agent: *
 Allow: /
 
+# Sitemap
 Sitemap: https://skyelite.newaihubber.com/sitemap.xml
 
+# Block Next.js internal files
 Disallow: /_next/
 Disallow: /*.json$
+Disallow: /api/
+
+# Allow search engines to index all public pages
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Crawl-delay for polite crawlers
+Crawl-delay: 10
+
+# Host directive
+Host: https://skyelite.newaihubber.com

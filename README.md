@@ -1,6 +1,6 @@
 # SkyElite - Premium Private Jets Landing Page
 
-A premium landing page for SkyElite private jet services, built with React, TypeScript, Tailwind CSS, and Framer Motion.
+A high-converting, SEO-optimized landing page for SkyElite - a premium private jet service accessible to everyone.
 
 ## Demo URL
 **https://skyelite.newaihubber.com/**
@@ -9,12 +9,20 @@ A premium landing page for SkyElite private jet services, built with React, Type
 
 ## Features
 
-- Full-screen video background with autoplay
-- Premium typography with Inter font
-- Animated text reveals (fade-in-up effects)
-- Responsive navigation with mobile hamburger menu
-- Smooth animations using Framer Motion
-- Clean, modern design aesthetic
+- **Premium Design**: Modern, luxurious aesthetic that conveys exclusivity
+- **Fully Responsive**: Optimized for all devices - desktop, tablet, and mobile
+- **SEO Optimized**: Comprehensive meta tags, Schema.org structured data, sitemap, and robots.txt
+- **Smooth Animations**: Framer Motion animations for a polished user experience
+- **Demo Banner**: Professional demo label linking to Hubber Web
+
+## Sections
+
+1. **Hero** - Full-screen video with compelling headlines
+2. **Start** - Introduction to SkyElite services
+3. **Story** - Company history and mission
+4. **Rates** - Pricing tiers for different jet categories
+5. **Benefits** - Key advantages of choosing SkyElite
+6. **FAQ** - Frequently asked questions
 
 ## Tech Stack
 
@@ -26,36 +34,33 @@ A premium landing page for SkyElite private jet services, built with React, Type
 - Lucide React
 - Google Fonts (Inter)
 
-## Sections
+## Development
 
-1. **Hero** - Full-screen video background with premium headline and CTAs
-2. **Navigation** - Responsive nav with SkyElite branding
+```bash
+npm install
+npm run dev
+```
+
+## Build
+
+```bash
+npm run build
+```
 
 ## SEO Files Included
 
 | File | Purpose |
 |------|---------|
-| `sitemap.xml` | Search engine indexing |
-| `robots.txt` | Crawler instructions |
-| `ads.txt` | Google AdSense verification |
-| `llm.txt` | LLM documentation |
-
-## Getting Started
-
-```bash
-# Install dependencies
-npm install
-
-# Run development server
-npm run dev
-
-# Build for production
-npm run build
-```
+| `sitemap.xml` | Search engine indexing with priority tags |
+| `robots.txt` | Crawler instructions and directives |
+| `site.webmanifest` | PWA manifest for mobile integration |
+| Schema.org JSON-LD | Structured data for rich search results |
 
 ## Credits
 
-**Demo by [New AI Hub](https://newaihubber.com)**
+**Demo by [Hubber Web](https://newaihubber.com)**
+
+Premium websites for coaches, consultants & course creators.
 
 ---
 
