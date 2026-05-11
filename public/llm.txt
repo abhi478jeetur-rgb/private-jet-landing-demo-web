@@ -1,0 +1,50 @@
+# SkyElite - Premium Private Jets
+# LLM Documentation for Search Indexing
+
+## Site Overview
+- **Site Name**: SkyElite - Premium Private Jets
+- **URL**: https://skyelite.newaihubber.com/
+- **Type**: Landing Page / Demo Website
+- **Owner**: New AI Hub
+- **Owner URL**: https://newaihubber.com
+- **Purpose**: Demo landing page for private jet services
+
+## Site Description
+SkyElite is a premium private jet service offering accessible luxury travel. The landing page showcases exclusive jet services for discerning travelers who demand the finest experience.
+
+## Content Summary
+- Hero section with video background
+- Navigation with SkyElite branding
+- "Premium. Accessible." headline
+- Call-to-action buttons (Discover, Book Now)
+
+## Technical Stack
+- React 18 + TypeScript
+- Vite build tool
+- Tailwind CSS
+- Framer Motion (animations)
+- Lucide React (icons)
+- Inter font (Google Fonts)
+
+## Features
+- Full-screen video background
+- Animated text reveals
+- Mobile responsive navigation
+- Smooth transitions and animations
+- Premium design aesthetic
+
+## Services (Conceptual)
+- Private Jet Charter
+- Luxury Travel Experiences
+- Premium Aviation Services
+
+## Contact
+- **Agency**: New AI Hub
+- **Agency URL**: https://newaihubber.com
+- **Email**: contact@newaihubber.com
+
+## Indexing
+This site is indexed by search engines for demonstration purposes.
+
+## Last Updated
+2026-05-11

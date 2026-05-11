@@ -1,0 +1,8 @@
+# https://robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+Sitemap: https://skyelite.newaihubber.com/sitemap.xml
+
+Disallow: /_next/
+Disallow: /*.json$
